@@ -1,1 +1,13 @@
-Welcome to the ticktask wiki!
+* /api
+    * メイン処理用API
+* /static
+    * 基本的な画像類や、外部ライブラリjs,css
+    * /images
+    * /xxx
+    * /lib
+        * フロント
+        * /js
+        * /css
+        * /img
+* /help
+    * ヘルプページ
